@@ -1,4 +1,4 @@
-![AI-Native Product Builder: TypeScript, Next.js, PostgreSQL. Six products shipped by directing Claude Code.](assets/cover.png)
+![AI-Native Product Builder · Creative Technologist · Graphic & UI Designer. I build products end to end with AI: 6 live apps shipped with Claude Code.](assets/cover.png)
 
 <a href="https://visitorbadge.io/status?path=SamsonPG"><img align="right" src="https://api.visitorbadge.io/api/visitors?path=SamsonPG&label=VISITORS&countColor=%23263759" /></a>
 
@@ -8,9 +8,9 @@
 
 <br/>
 
-**AI-native product builder — full-stack web products, built with Claude Code.**
+**AI-native product builder and creative technologist — I build products end to end with Claude Code.**
 I build and operate production systems solo at [Acsaven](https://acsaven.com), an independent software studio.
-Shipped six production apps with Claude Code, drawing on a product and design background.
+Shipped six production apps. I don’t hand-write the code; Claude Code does. I decide what to build, write the spec, direct the AI, review and test every change, ship and run it, and design the brand and UI.
 
 The products focus on the part that shows up *after* launch: encryption for stored credentials, permission checks where the UI and the server agree, webhooks that survive retries, and CI that fails when those slip.
 
@@ -59,9 +59,9 @@ Source: [acsavenhq/llm-docs-lab](https://github.com/acsavenhq/llm-docs-lab)
 
 ### Before this
 
-Nearly two years at Benagon Technologies (software developer trainee, then software developer, Jun 2024 – May 2026), where I delivered features with AI tools. Before software: over four years in Bahrain in graphic design, print production and computer sales (2018–2022), and an MSc in Electronics. That background is why I care about things working in the real world, not only on my machine.
+Two years at Benagon Technologies (Software Developer Trainee, then Software Developer, Jun 2024 – May 2026), where I completed the tasks, features and bug fixes assigned to me on 20X, a UK healthcare staffing SaaS, on time, using AI tools. Before software: over four years in Bahrain in graphic design, print production and computer sales (2018–2022), and an MSc in Electronics. That background is why I care about things working in the real world, not only on my machine.
 
-**Open to full-stack and frontend roles** — anywhere in India, remote, or abroad, including Gulf countries; willing to relocate.
+**Open to roles as an AI-Native Product Builder, Creative Technologist, or UI / Graphic Designer** — anywhere in India, remote, or abroad, including Gulf countries; willing to relocate.
 
 [LinkedIn](https://www.linkedin.com/in/samsonpg) · [acsaven.com](https://acsaven.com) · [@acsavenhq](https://github.com/acsavenhq) 
 ### 📺 Latest YouTube Videos  [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UCXJ7Dql-WDTjjDSV3STP3LQ?sub_confirmation=1)
