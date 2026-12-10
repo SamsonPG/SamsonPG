@@ -20,7 +20,7 @@ The products focus on the part that shows up *after* launch: encryption for stor
 
 **[TryTokka](https://trytokka.com)** — AI API spend monitoring for developers and teams
 Next.js · TypeScript · Supabase/Postgres · Vercel
-99 API routes · 71 migrations · 743 automated tests
+99 API routes · 72 migrations · 743 automated tests
 AES-256-GCM credential encryption, Row-Level Security, TOTP 2FA, and payment integrations for Razorpay, Dodo and Stripe with signature-verified, idempotent webhooks.
 The three credential-handling modules are [published for review](https://github.com/acsavenhq/trytokka-security) — you shouldn't have to take a security claim on trust.
 
