@@ -59,7 +59,7 @@ Source: [acsavenhq/llm-docs-lab](https://github.com/acsavenhq/llm-docs-lab)
 
 ### Before this
 
-Two years at Benagon Technologies (Software Developer Trainee, then Software Developer, Jun 2024 – May 2026), where I completed the tasks, features and bug fixes assigned to me on 20X, a UK healthcare staffing SaaS, on time, using AI tools. Before software: over four years in Bahrain in graphic design, print production and computer sales (2018–2022), and an MSc in Electronics. That background is why I care about things working in the real world, not only on my machine.
+Two years at Benagon Technologies (Software Developer Trainee, then Software Developer, Jun 2024 – May 2026), where I completed the tasks, features and bug fixes assigned to me on 20X, a UK healthcare staffing SaaS, on time, using AI tools, including the Classic Dashboard in 20X v2 (the original dashboard rebuilt with a modern touch). Before software: over four years in Bahrain in graphic design, print production and computer sales (2018–2022), and an MSc in Electronics. That background is why I care about things working in the real world, not only on my machine.
 
 **Open to roles as an AI-Native Product Builder, Creative Technologist, or UI / Graphic Designer** — anywhere in India, remote, or abroad, including Gulf countries; willing to relocate.
 
