@@ -93,6 +93,9 @@ Two years at Benagon Technologies (Software Developer Trainee, then Software Dev
 <img align="center" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quotes" height="180em">
 </div>
 
+<br/>
+<a href="https://www.youtube.com/@samsonpg"><img src="assets/do-what-is-great.jpg" alt="Do What Is Great. My motto, from my YouTube channel banner." width="100%"></a>
+
 </div>  
 
 
